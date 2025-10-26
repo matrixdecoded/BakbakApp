@@ -1,0 +1,146 @@
+[
+    {
+        "merged": "com.bakbak.app-debug-57:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.bakbak.app-main-59:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/layout_fragment_stopwatch.xml.flat",
+        "source": "com.bakbak.app-main-59:/layout/fragment_stopwatch.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.bakbak.app-main-59:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.bakbak.app-main-59:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/drawable_ic_alarm_24.xml.flat",
+        "source": "com.bakbak.app-main-59:/drawable/ic_alarm_24.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.bakbak.app-main-59:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.bakbak.app-main-59:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.bakbak.app-main-59:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.bakbak.app-main-59:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.bakbak.app-main-59:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.bakbak.app-main-59:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/layout_item_lap_time.xml.flat",
+        "source": "com.bakbak.app-main-59:/layout/item_lap_time.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/layout_fragment_timers.xml.flat",
+        "source": "com.bakbak.app-main-59:/layout/fragment_timers.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/drawable_ic_timer_24.xml.flat",
+        "source": "com.bakbak.app-main-59:/drawable/ic_timer_24.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/layout_dialog_add_alarm.xml.flat",
+        "source": "com.bakbak.app-main-59:/layout/dialog_add_alarm.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/layout_activity_main.xml.flat",
+        "source": "com.bakbak.app-main-59:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/drawable_ic_clock_24.xml.flat",
+        "source": "com.bakbak.app-main-59:/drawable/ic_clock_24.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.bakbak.app-main-59:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/layout_item_timer.xml.flat",
+        "source": "com.bakbak.app-main-59:/layout/item_timer.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/layout_item_alarm.xml.flat",
+        "source": "com.bakbak.app-main-59:/layout/item_alarm.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/navigation_mobile_navigation.xml.flat",
+        "source": "com.bakbak.app-main-59:/navigation/mobile_navigation.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/layout_dialog_add_timer.xml.flat",
+        "source": "com.bakbak.app-main-59:/layout/dialog_add_timer.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/drawable_ic_edit_24.xml.flat",
+        "source": "com.bakbak.app-main-59:/drawable/ic_edit_24.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/layout_fragment_clock.xml.flat",
+        "source": "com.bakbak.app-main-59:/layout/fragment_clock.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/drawable_ic_add_24.xml.flat",
+        "source": "com.bakbak.app-main-59:/drawable/ic_add_24.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/layout_fragment_alarms.xml.flat",
+        "source": "com.bakbak.app-main-59:/layout/fragment_alarms.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.bakbak.app-main-59:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/drawable_ic_stopwatch_24.xml.flat",
+        "source": "com.bakbak.app-main-59:/drawable/ic_stopwatch_24.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.bakbak.app-main-59:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/xml_backup_rules.xml.flat",
+        "source": "com.bakbak.app-main-59:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/xml_data_extraction_rules.xml.flat",
+        "source": "com.bakbak.app-main-59:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.bakbak.app-main-59:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.bakbak.app-main-59:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.bakbak.app-main-59:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/drawable_ic_delete_24.xml.flat",
+        "source": "com.bakbak.app-main-59:/drawable/ic_delete_24.xml"
+    },
+    {
+        "merged": "com.bakbak.app-debug-57:/xml_file_paths.xml.flat",
+        "source": "com.bakbak.app-main-59:/xml/file_paths.xml"
+    }
+]
